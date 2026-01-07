@@ -1,0 +1,20 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "Your project description",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "gulp",
+    "gulp": "gulp",
+    "test": "gulp test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^15.8.2",
+    "gulp": "^4.0.2",
+    "gulp-shell": "^0.8.0",
+    "jest": "^29.0.0",
+    "parcel": "^2.0.0"
+  }
+}
